@@ -11,7 +11,7 @@ Setiap titik api satelit terikat ke pemegang izin pemilik lahannya, tercatat di 
 | Aplikasi live | https://agmon.site (dasbor live: https://agmon.site/dashboard) |
 | Kontrak FireBond (Monad testnet, chain 10143) | [`0x9678b78624706d383b606412A37289879cE8bC8A`](https://testnet.monadvision.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) · kode sumber terverifikasi di MonadVision dan Monadscan |
 | Waktu deploy | 24 Okt 2026, 11.48 WIB, selama Monad Blitz Jogja · [tx deploy](https://testnet.monadvision.com/tx/0x547a2fde1441eaa867871aa9b03b0de5d11fe11b9bb774c8375e50a8e4fc736c) |
-| Video demo | **TBD** |
+| Video demo | [docs/agmon-ad-video.mp4](docs/agmon-ad-video.mp4) (55 detik, juga di [X](https://x.com/yogasams/status/2113900907784232969)) |
 | Cakupan | Titik api seluruh Indonesia · izin pilot di Kalimantan Barat |
 
 > Izin di `data/` fiktif dan titik apinya sintetis, dibuat supaya alur demo pasti terpicu. Data titik api asli ditarik langsung dari NASA FIRMS.
@@ -31,7 +31,7 @@ Bukti untuk setiap kriteria penilaian. Angka per 24 Okt 2026, 16.20 WIB.
 | Advance · Kontrak terverifikasi | 25 | [MonadVision](https://testnet.monadvision.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) (perfect match) dan [Monadscan](https://testnet.monadscan.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) |
 | Advance · Bisa dijalankan orang lain dari README | 25 | Jalur A: web saja, sekitar 3 menit, kunci publik hanya-baca. Jalur B: semua komponen. |
 | Advance · Posting X atau LinkedIn dengan tag @monad @monad_dev @geeky_kartikey | 25 | [Posting X](https://x.com/yogasams/status/2113900907784232969) · [Posting LinkedIn](https://www.linkedin.com/posts/yogasamsu_monad-blockchain-karhutla-ugcPost-7519652189989081088-By2d/) |
-| Advance · Video demo, minimal 30 detik | 25 | _tautan menyusul_ |
+| Advance · Video demo, minimal 30 detik | 25 | Video 55 detik di repo: [docs/agmon-ad-video.mp4](docs/agmon-ad-video.mp4) |
 | Advance · Video iklan kreatif | 25 | Video cerita AgMon 55 detik, diposting di [X](https://x.com/yogasams/status/2113900907784232969) |
 | Advance · 5.000+ tayangan gabungan | 25 | _jumlah menyusul_ |
 | Bonus · Kontrak di Monad mainnet | 25 | Belum; hanya testnet |

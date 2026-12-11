@@ -11,7 +11,7 @@ Every satellite fire hotspot tied to the permit holder whose land it falls on, r
 | Live app | https://agmon.site (live dashboard: https://agmon.site/dashboard) |
 | FireBond contract (Monad testnet, chain 10143) | [`0x9678b78624706d383b606412A37289879cE8bC8A`](https://testnet.monadvision.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) · source verified on MonadVision and Monadscan |
 | Deployed | 24 Oct 2026, 11:48 WIB, during Monad Blitz Jogja · [deploy tx](https://testnet.monadvision.com/tx/0x547a2fde1441eaa867871aa9b03b0de5d11fe11b9bb774c8375e50a8e4fc736c) |
-| Demo video | **TBD** |
+| Demo video | [docs/agmon-ad-video.mp4](docs/agmon-ad-video.mp4) (55 s, also on [X](https://x.com/yogasams/status/2113900907784232969)) |
 | Coverage | Hotspots across all of Indonesia · pilot permit in West Kalimantan |
 
 > The permit in `data/` is fictional and the hotspots are synthetic, made so the demo always triggers. Live hotspots come straight from NASA FIRMS.
@@ -31,7 +31,7 @@ Evidence for each judging criterion. Numbers as of 24 Oct 2026, 16:20 WIB.
 | Advance · Contract verified | 25 | [MonadVision](https://testnet.monadvision.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) (perfect match) and [Monadscan](https://testnet.monadscan.com/address/0x9678b78624706d383b606412A37289879cE8bC8A) |
 | Advance · Someone else can run it from the README | 25 | Path A: web only, about 3 minutes, public read-only key. Path B: full stack. |
 | Advance · Posted on X or LinkedIn with @monad @monad_dev @geeky_kartikey | 25 | [X post](https://x.com/yogasams/status/2113900907784232969) · [LinkedIn post](https://www.linkedin.com/posts/yogasamsu_monad-blockchain-karhutla-ugcPost-7519652189989081088-By2d/) |
-| Advance · Demo video, 30 s or more | 25 | _link pending_ |
+| Advance · Demo video, 30 s or more | 25 | 55-second video in the repo: [docs/agmon-ad-video.mp4](docs/agmon-ad-video.mp4) |
 | Advance · Creative ad video | 25 | 55-second AgMon story video, posted on [X](https://x.com/yogasams/status/2113900907784232969) |
 | Advance · 5K+ combined views | 25 | _count pending_ |
 | Bonus · Contract on Monad mainnet | 25 | Not done; testnet only |
